@@ -4,42 +4,62 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:padding="32dp"
-    android:gravity="center">
+    android:gravity="center"
+    android:background="#F5F7FA">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Enviar mensaje"
-        android:textSize="26sp"
+        android:textSize="28sp"
         android:textStyle="bold"
+        android:textColor="#1F2937"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Escribe un mensaje para continuar"
+        android:textSize="14sp"
+        android:textColor="#6B7280"
         android:layout_marginBottom="24dp" />
 
     <EditText
         android:id="@+id/editTextMensaje"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Escribe un mensaje"
+        android:hint="Escribe un mensaje..."
         android:padding="16dp"
-        android:textSize="16sp" />
+        android:textSize="16sp"
+        android:textColor="#1F2937"
+        android:textColorHint="#9CA3AF"
+        android:backgroundTint="#6366F1" />
 
     <Button
         android:id="@+id/buttonEnviar"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="20dp"
         android:text="Enviar"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
         android:paddingLeft="32dp"
         android:paddingRight="32dp"
         android:paddingTop="12dp"
-        android:paddingBottom="12dp" />
+        android:paddingBottom="12dp"
+        android:backgroundTint="#6366F1" />
 
     <TextView
         android:id="@+id/textViewResultado"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="32dp"
-        android:textSize="20sp"
+        android:layout_marginTop="28dp"
+        android:padding="16dp"
+        android:textSize="18sp"
         android:textStyle="bold"
+        android:textColor="#374151"
+        android:gravity="center"
         android:text="" />
 
 </LinearLayout>
